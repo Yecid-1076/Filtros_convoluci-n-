@@ -6,7 +6,7 @@ from scipy.signal import convolve2d
 import os
 
 # Cargar una imagen de tu elección
-ruta_imagen = './imagenes/TIGRE.jpeg' 
+ruta_imagen = './imagenes/image.png' 
 
 # Leer la imagen en escala de grises
 imagen = cv2.imread(ruta_imagen, cv2.IMREAD_GRAYSCALE)
@@ -46,10 +46,10 @@ img_bordes = np.uint8(img_bordes)
 
 # Guardar las imágenes resultantes
 print("Guardando imágenes...")
-cv2.imwrite('suavizada.jpg', img_suavizada)
-cv2.imwrite('realzada.jpg', img_realzada)
-cv2.imwrite('bordes.jpg', img_bordes)
-print(" Imágenes guardadas: suavizada.jpg, realzada.jpg, bordes.jpg")
+cv2.imwrite('./resultados/suavizada.png', img_suavizada)
+cv2.imwrite('./resultados/realzada.png', img_realzada)
+cv2.imwrite('./resultados/bordes.png', img_bordes)
+print(" Imágenes guardadas: suavizada.png, realzada.png, bordes.png")
 
 # Mostrar las tres imágenes juntas con matplotlib
 plt.figure(figsize=(12,4))
